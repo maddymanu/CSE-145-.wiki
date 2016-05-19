@@ -27,3 +27,9 @@ Gather real world flying bath and fine tune the algorithms for navigation and ob
 ## Milestone 5
 
 Time assigned for bug fixes and preparing for the final presentation and video.
+
+# Team Members
+
+Aditya Bansal `https://github.com/maddymanu`
+
+### Dhruv Kaushal `https://github.com/dhruvrrp`
