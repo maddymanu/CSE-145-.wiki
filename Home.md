@@ -32,4 +32,4 @@ Time assigned for bug fixes and preparing for the final presentation and video.
 
 Aditya Bansal `https://github.com/maddymanu`
 
-### Dhruv Kaushal `https://github.com/dhruvrrp`
+Dhruv Kaushal `https://github.com/dhruvrrp`
