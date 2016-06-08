@@ -12,24 +12,20 @@ Interfacing the drone with ROS and get it to fly semi autonomously in predetermi
 
 ##  Milestone 2
 
-Set up the our AR parrot drone to be able to detect tags and provide meaningful data that we can use to set up the tracking algorithm. 
+Set up the our AR parrot drone to be able to detect tags and provide meaningful data that we can use to set up the tracking algorithm. We did this using the inbuilt tag detection, and no openCV code was utilized.
 
 ##  Milestone 3
 
-Setting up the autonomous flight navigation so that the drone can detect the tag and follow it from the configured distance.
+PID controller. To get fast/slow modes of adjustment so we can have slow (walking, hiking) mode and more aggressive mode for running etc. 
 
-Heuristic algorithm to decide what the drone should do in case of loss of the tag. 
-
-Set up object detection for the drone to detect obstacles in its path and prevent it from crashing into walls, trees, etc.
 
 ##  Milestone 4
 
-Gather real world flying bath and fine tune the algorithms for navigation and object detection.
+Autonomous Tag following. Getting everything together.
 
 ## Milestone 5
 
-Time assigned for bug fixes and preparing for the final presentation and video.
-
+Bug fixes.
 
 # Future Work
 
