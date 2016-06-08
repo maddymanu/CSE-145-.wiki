@@ -30,9 +30,6 @@ Gather real world flying bath and fine tune the algorithms for navigation and ob
 
 Time assigned for bug fixes and preparing for the final presentation and video.
 
-# Current Work
-
-Current we are a little behind schedule and working on milestone 4 of our project, fine tuning our algorithms.
 
 # Future Work
 
